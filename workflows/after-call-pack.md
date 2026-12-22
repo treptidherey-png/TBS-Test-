@@ -17,6 +17,7 @@ Trepti types: `Call done, [Name]`
 
 ## Pack
 
+- How they think (put this first): stories, beliefs and examples they shared, in their words, and what they said they want to sound like. Say whose story it is. Draft samples and follow-ups from this.
 - Check first: conflicts, unclear lines, anything that differs from the Notion log.
 - Decisions: agreed, and not agreed.
 - Actions: owner, date, and whether the date was said on the call or is proposed.
@@ -29,6 +30,10 @@ Trepti types: `Call done, [Name]`
 - Never invent a commitment, date, price or name. Mark unclear lines.
 - Keep NDA and private details out of anything the other person receives.
 - One person per pack. Do not use another client's information.
+
+## Test log
+
+- Call 1: not passed. The pack listed decisions and actions but missed the person's thinking and story, which the content depends on. Added the "How they think" section.
 
 ## Test pass
 
