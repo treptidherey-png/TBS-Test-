@@ -29,6 +29,7 @@ Trepti types: `Call done, [Name]`
 
 - Nothing is sent or saved without approval.
 - Never invent a commitment, date, price or name. Mark unclear lines.
+- Commercials and sensitive work notes go on the person's Notion page, never in a calendar description.
 - Keep NDA and private details out of anything the other person receives.
 - One person per pack. Do not use another client's information.
 
