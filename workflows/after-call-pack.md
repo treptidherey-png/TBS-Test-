@@ -17,6 +17,7 @@ Trepti types: `Call done, [Name]`
 
 ## Pack
 
+- Next step, always at the very top: the next meeting date and time, what to do before it (owner and date), and what to get from it.
 - How they think (put this first): stories, beliefs and examples they shared, in their words, and what they said they want to sound like. Say whose story it is. Draft samples and follow-ups from this.
 - Check first: conflicts, unclear lines, anything that differs from the Notion log.
 - Decisions: agreed, and not agreed.
@@ -34,6 +35,7 @@ Trepti types: `Call done, [Name]`
 ## Test log
 
 - Call 1: not passed. The pack listed decisions and actions but missed the person's thinking and story, which the content depends on. Added the "How they think" section.
+- Call 1, second check: the next step was buried. It now goes at the top.
 
 ## Test pass
 
